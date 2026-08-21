@@ -1,0 +1,31 @@
+{
+  "raw_rows": 187531,
+  "clean_rows": 60000,
+  "winner": "RandomForest",
+  "metrics": [
+    {
+      "model": "LinearRegression",
+      "MAE": 4836640.019060873,
+      "RMSE": 9536321.120676458,
+      "R2": 0.5571301240185036
+    },
+    {
+      "model": "RandomForest",
+      "MAE": 1576022.1439294366,
+      "RMSE": 6793933.474811327,
+      "R2": 0.7752203519258747
+    }
+  ],
+  "features": [
+    "carpet_area_sqft",
+    "floor_num",
+    "bathroom",
+    "balcony",
+    "location_grouped",
+    "Furnishing",
+    "Transaction",
+    "Ownership",
+    "facing"
+  ],
+  "locations": 51
+}
