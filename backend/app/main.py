@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from .schemas.prediction import PredictionRequest, PredictionResponse
 from .services.preprocessing import request_to_frame
 
-MODEL_PATH = Path(__file__).resolve().parents[2] / 'models' / 'house_price.pkl'
+MODEL_PATH = Path(__file__).resolve().parents[1] / 'models' / 'house_price.pkl'
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
